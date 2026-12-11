@@ -14,7 +14,7 @@ import {
   Loader2,
   KeyRound,
 } from "lucide-react";
-import { loginVendor } from "../../Redux/Slices/Vendorslice";
+import { loginVendor } from "../../Redux/Slices/VendorSlice";
 
 
 const Login = () => {

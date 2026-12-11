@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux';
-import { getVendorDashboard } from '../../Redux/Slices/Vendorslice';
+import { getVendorDashboard } from '../../Redux/Slices/VendorSlice';
 import toast from 'react-hot-toast';
 import { Activity, ArrowUpRight, CalendarCheck, Car, CarFront, CheckCircle2, CircleAlert, ClipboardListIcon, Clock, CreditCard, IndianRupee, RefreshCw, ShieldCheck, Star, TrendingUp, Wallet, XCircle } from 'lucide-react';
 

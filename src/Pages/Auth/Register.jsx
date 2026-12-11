@@ -1,9 +1,9 @@
-import { ArrowRight, Building, Building2, Building2Icon, CarFront, CheckCircle2, Eye, EyeOff, FileText, ImagePlus, Lock, Mail, MapPin, Phone, Upload, User, UserRound, X } from 'lucide-react'
+import { ArrowRight, Building, Building2, CarFront, CheckCircle2, Eye, EyeOff, FileText, ImagePlus, Lock, Mail, MapPin, Phone, Upload, User, UserRound, X } from 'lucide-react'
 import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast'
 import { useDispatch } from 'react-redux'
 import { Link, useNavigate } from 'react-router-dom'
-import { registerVendor } from '../../Redux/Slices/Vendorslice'
+import { registerVendor } from '../../Redux/Slices/VendorSlice'
 
 
 const InputField = ({label,name,icon:Icon,type = "text",placeholder,value,onChange,required = true}) => {

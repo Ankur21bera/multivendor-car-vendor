@@ -2,7 +2,7 @@ import { Bell, CalendarDays, Car, CarFront, ChevronRight, ClipboardList, CreditC
 import React from 'react'
 import { useDispatch } from 'react-redux';
 import { NavLink, useNavigate } from 'react-router-dom'
-import { logoutVendor } from '../../Redux/Slices/Vendorslice';
+import { logoutVendor } from '../../Redux/Slices/VendorSlice';
 import toast from 'react-hot-toast';
 
 const Sidebar = ({ isOpen, onClose }) => {

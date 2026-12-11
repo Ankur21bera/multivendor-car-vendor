@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import toast from 'react-hot-toast';
 import { useDispatch, useSelector } from 'react-redux'
 import { Link, useNavigate } from 'react-router-dom';
-import { forgotVendorPassword } from '../../Redux/Slices/Vendorslice';
+import { forgotVendorPassword } from '../../Redux/Slices/VendorSlice';
 import { ArrowLeft, ArrowRight, CarFront, KeyRound, Loader2, LockKeyhole, Mail, ShieldCheck } from 'lucide-react';
 
 const ForgotPassword = () => {
